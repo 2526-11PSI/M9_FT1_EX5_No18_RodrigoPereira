@@ -12,3 +12,6 @@ print("A subtração é",subtração)
 #multiplicação
 multiplicação= v1*v2
 print("A multiplicação é",multiplicação)
+#divisão
+divisão= v1/v2
+print("A divisão é",divisão)
