@@ -8,5 +8,7 @@ soma= v1+v2
 print("A soma é",soma)
 #subtração
 subtração= v1-v2
-print("A soma é",subtração)
-
+print("A subtração é",subtração)
+#multiplicação
+multiplicação= v1*v2
+print("A multiplicação é",multiplicação)
